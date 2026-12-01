@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Hushplay – ভিডিওর বিজ্ঞাপন ব্লকার"
+  },
+  "extDesc": {
+    "message": "YouTube-এর বিজ্ঞাপন ও ট্র্যাকার ব্লক করে, মনোযোগ নষ্ট করা জিনিস লুকায়। YouTube বা Google-এর সঙ্গে যুক্ত নয়।"
+  },
+  "settings": {
+    "message": "সেটিংস"
+  },
+  "settingsTitle": {
+    "message": "Hushplay সেটিংস"
+  },
+  "signInStart": {
+    "message": "ব্লক শুরু করতে সাইন ইন করুন"
+  },
+  "on": {
+    "message": "ব্লকিং চালু আছে"
+  },
+  "off": {
+    "message": "ব্লকিং বন্ধ আছে"
+  },
+  "adsRemoved": {
+    "message": "এ পর্যন্ত সরানো বিজ্ঞাপন: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "today": {
+    "message": "আজ দেখেছেন: $A$ মিনিট",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "sponsorsSkipped": {
+    "message": "বাদ দেওয়া স্পনসর অংশ: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "allowChannel": {
+    "message": "এই চ্যানেলের বিজ্ঞাপন দেখান"
+  },
+  "allowSite": {
+    "message": "এই সাইটের বিজ্ঞাপন দেখান"
+  },
+  "zapBtn": {
+    "message": "এই পেজের কিছু লুকান"
+  },
+  "zapFail": {
+    "message": "এই পেজে কিছু লুকানো যায় না।"
+  },
+  "blockedNote": {
+    "message": "বিজ্ঞাপন স্কিপ করলেও YouTube ভিডিও চালাচ্ছে না। ফিল্টার আপডেট দেখুন, অথবা এই ভিডিওর জন্য ব্লকিং বন্ধ করুন।"
+  },
+  "fallbackNote": {
+    "message": "YouTube একটি ভিডিও আটকেছিল, তাই এখন বিজ্ঞাপন শব্দ ছাড়া এসে স্কিপ হয়। ২৪ ঘণ্টার মধ্যে পুরো ব্লকিং ফিরবে।"
+  },
+  "check": {
+    "message": "আপডেট দেখুন"
+  },
+  "checking": {
+    "message": "দেখা হচ্ছে…"
+  },
+  "tryFull": {
+    "message": "এখনই পুরো ব্লকিং চালু করুন"
+  },
+  "account": {
+    "message": "অ্যাকাউন্ট"
+  },
+  "noAccount": {
+    "message": "আপনি অ্যাকাউন্ট ছাড়া Hushplay ব্যবহার করছেন। সেটিংস এই ডিভাইসেই থাকে।"
+  },
+  "noLogin": {
+    "message": "ইমেইল সাইন-ইন এখনো চালু নয়। অ্যাকাউন্ট ছাড়াই সব কাজ করে।"
+  },
+  "signedInAs": {
+    "message": "$A$ দিয়ে সাইন ইন করা আছে",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncOk": {
+    "message": "সাইন ইন করা সব ব্রাউজারে সেটিংস সিঙ্ক হয়। অনুমোদিত সাইট ও লুকানো অংশ এই ডিভাইসেই থাকে।"
+  },
+  "syncBad": {
+    "message": "সেটিংস সিঙ্ক হয়নি: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "signOut": {
+    "message": "সাইন আউট"
+  },
+  "delAccount": {
+    "message": "অ্যাকাউন্ট মুছুন"
+  },
+  "delAsk": {
+    "message": "এতে আপনার অ্যাকাউন্ট ও সিঙ্ক করা সেটিংস মুছে যাবে। ফেরত আনা যাবে না।"
+  },
+  "keepAccount": {
+    "message": "অ্যাকাউন্ট রাখুন"
+  },
+  "blocking": {
+    "message": "ব্লকিং"
+  },
+  "enabled": {
+    "message": "বিজ্ঞাপন ব্লক করুন"
+  },
+  "enabledD": {
+    "message": "YouTube ও এমবেড করা প্লেয়ারের ভিডিও, ওভারলে, ব্যানার ও ফিড বিজ্ঞাপন"
+  },
+  "trackers": {
+    "message": "ট্র্যাকার ও ক্ষতিকর ডোমেইন ব্লক করুন"
+  },
+  "trackersD": {
+    "message": "সব সাইটে কাজ করে"
+  },
+  "acceptableAds": {
+    "message": "বিরক্তিকর নয় এমন বিজ্ঞাপন দেখান"
+  },
+  "acceptableAdsD": {
+    "message": "ব্যানার ও ফিড বিজ্ঞাপন দেখাবে। ভিডিও ও পপ-আপ ব্লকই থাকবে"
+  },
+  "sponsorSkip": {
+    "message": "ভিডিওর ভেতরের স্পনসর অংশ বাদ দিন"
+  },
+  "sponsorSkipD": {
+    "message": "ফ্রি SponsorBlock কমিউনিটি ডেটা ব্যবহার করে। ভিডিও আইডির এলোমেলো করা মাত্র ৪টি অক্ষর পাঠায়, তাই কোন ভিডিও দেখছেন তা বোঝা যায় না"
+  },
+  "focus": {
+    "message": "মনোযোগ"
+  },
+  "focusMode": {
+    "message": "ফোকাস মোড"
+  },
+  "focusModeD": {
+    "message": "এক সুইচে হোম ফিড, শর্টস, সম্পর্কিত ভিডিও, কমেন্ট ও শেষের কার্ড লুকায়"
+  },
+  "dailyLimit": {
+    "message": "দৈনিক দেখার সীমা"
+  },
+  "dailyLimitD": {
+    "message": "সময় শেষ হলে ভিডিও থামায়। হিসাব শুধু এই ডিভাইসে থাকে"
+  },
+  "noLimit": {
+    "message": "সীমা নেই"
+  },
+  "mins": {
+    "message": "$A$ মিনিট",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "limitHit": {
+    "message": "আজকের $A$ মিনিটের সীমা শেষ।",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "more15": {
+    "message": "আরও ১৫ মিনিট"
+  },
+  "stopNow": {
+    "message": "আজকের মতো শেষ"
+  },
+  "skippedToast": {
+    "message": "স্পনসর অংশ বাদ দেওয়া হয়েছে"
+  },
+  "undo": {
+    "message": "ফিরে যান"
+  },
+  "backgroundPlay": {
+    "message": "ব্যাকগ্রাউন্ডে চালান"
+  },
+  "backgroundPlayD": {
+    "message": "অন্য ট্যাবে গেলেও চলতে থাকে"
+  },
+  "dataSaver": {
+    "message": "ডেটা সাশ্রয়"
+  },
+  "dataSaverD": {
+    "message": "ভিডিও সর্বোচ্চ 360p-তে চলে"
+  },
+  "hideShorts": {
+    "message": "শর্টস লুকান"
+  },
+  "hideRelated": {
+    "message": "সম্পর্কিত ভিডিও লুকান"
+  },
+  "hideComments": {
+    "message": "কমেন্ট লুকান"
+  },
+  "hideThumbs": {
+    "message": "থাম্বনেইল লুকান"
+  },
+  "hideEndCards": {
+    "message": "শেষের কার্ড লুকান"
+  },
+  "hideLiveChat": {
+    "message": "লাইভ চ্যাট লুকান"
+  },
+  "privacy": {
+    "message": "গোপনীয়তা ও ডেটা"
+  },
+  "cleanLinks": {
+    "message": "YouTube লিংক থেকে ট্র্যাকিং সরান"
+  },
+  "cleanLinksD": {
+    "message": "কে লিংক শেয়ার করেছে তা বোঝায় এমন কোড (si, pp, utm) বাদ দেয়"
+  },
+  "localData": {
+    "message": "Hushplay-তে কোনো অ্যানালিটিক্স নেই এবং আপনি কী দেখেন তা রেকর্ড করে না। সাইন ইন না করলে আপনার ডেটা এই ডিভাইসেই থাকে।"
+  },
+  "export": {
+    "message": "ব্যাকআপ রাখুন"
+  },
+  "import": {
+    "message": "ব্যাকআপ ফেরত আনুন"
+  },
+  "erase": {
+    "message": "আমার ডেটা মুছুন"
+  },
+  "eraseAsk": {
+    "message": "এই ডিভাইসের সেটিংস, তালিকা, গণনা ও দেখার সময় মুছে যাবে। ফেরত আনা যাবে না।"
+  },
+  "cancel": {
+    "message": "ডেটা রাখুন"
+  },
+  "badBackup": {
+    "message": "এই ফাইলটি Hushplay ব্যাকআপ নয়।"
+  },
+  "restored": {
+    "message": "ব্যাকআপ ফেরত এসেছে।"
+  },
+  "erased": {
+    "message": "ডেটা মুছে গেছে।"
+  },
+  "allowedH": {
+    "message": "যেসব চ্যানেল ও সাইটে বিজ্ঞাপন চলবে"
+  },
+  "allowedE": {
+    "message": "এখনো নেই। কোনো ভিডিও বা সাইটে Hushplay খুলে অনুমতি দিন।"
+  },
+  "channel": {
+    "message": "চ্যানেল"
+  },
+  "siteW": {
+    "message": "সাইট"
+  },
+  "remove": {
+    "message": "সরান"
+  },
+  "zapsH": {
+    "message": "লুকানো অংশ"
+  },
+  "zapsE": {
+    "message": "এখনো নেই। কোনো পেজে Hushplay খুলে “এই পেজের কিছু লুকান” বেছে নিন।"
+  },
+  "showAgain": {
+    "message": "আবার দেখান"
+  },
+  "filtersH": {
+    "message": "ফিল্টার"
+  },
+  "updated": {
+    "message": "আপডেট: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "notUpdated": {
+    "message": "এখনো আপডেট হয়নি"
+  },
+  "domains": {
+    "message": ", $A$টি বিজ্ঞাপন, ট্র্যাকার ও ম্যালওয়্যার ডোমেইন",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily": {
+    "message": "। প্রতিদিন দেখা হয়।"
+  },
+  "lastFail": {
+    "message": "শেষ চেষ্টা ব্যর্থ: $A$।",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "language": {
+    "message": "ভাষা"
+  },
+  "langAuto": {
+    "message": "ব্রাউজারের ভাষা"
+  },
+  "disclaimer": {
+    "message": "YouTube বা Google-এর সঙ্গে যুক্ত নয়। বিজ্ঞাপন ব্লক করা YouTube-এর শর্তের বিরুদ্ধে যেতে পারে।"
+  },
+  "email": {
+    "message": "ইমেইল"
+  },
+  "sendCode": {
+    "message": "ইমেইলে কোড পাঠান"
+  },
+  "badEmail": {
+    "message": "ইমেইল ঠিকানা লিখুন, যেমন name@example.com।"
+  },
+  "guestBtn": {
+    "message": "অ্যাকাউন্ট ছাড়া চালিয়ে যান"
+  },
+  "code": {
+    "message": "কোড"
+  },
+  "signIn": {
+    "message": "সাইন ইন"
+  },
+  "otherEmail": {
+    "message": "অন্য ইমেইল দিন"
+  },
+  "again": {
+    "message": "আবার কোড পাঠান"
+  },
+  "sentTo": {
+    "message": "$A$ ঠিকানায় কোড পাঠানো হয়েছে।",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentAgain": {
+    "message": "$A$ ঠিকানায় আবার কোড পাঠানো হয়েছে।",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "badCode": {
+    "message": "ইমেইলের কোডটি লিখুন। এতে শুধু সংখ্যা থাকে।"
+  },
+  "errNet": {
+    "message": "সাইন-ইন সার্ভারে যাওয়া যাচ্ছে না। ইন্টারনেট দেখে আবার চেষ্টা করুন।"
+  },
+  "errMany": {
+    "message": "অনেকবার চেষ্টা হয়েছে। এক মিনিট পরে আবার চেষ্টা করুন।"
+  },
+  "errCode": {
+    "message": "কোডটি ভুল বা মেয়াদ শেষ। নতুন ইমেইল দেখুন বা আবার কোড পাঠান।"
+  },
+  "errServer": {
+    "message": "সাইন-ইন সার্ভারে সমস্যা। কয়েক মিনিট পরে চেষ্টা করুন।"
+  },
+  "errAny": {
+    "message": "কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন।"
+  },
+  "errSignIn": {
+    "message": "আগে সাইন ইন করুন।"
+  },
+  "zTap": {
+    "message": "যা লুকাতে চান তাতে ট্যাপ বা ক্লিক করুন।"
+  },
+  "zAsk": {
+    "message": "চিহ্নিত অংশটি লুকাবেন?"
+  },
+  "zHide": {
+    "message": "লুকান"
+  },
+  "zMore": {
+    "message": "বেশি নিন"
+  },
+  "zLess": {
+    "message": "কম নিন"
+  },
+  "zClose": {
+    "message": "বন্ধ"
+  }
+}

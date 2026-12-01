@@ -1,0 +1,150 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "doubleclick.net",
+        "googlesyndication.com",
+        "googleadservices.com",
+        "adnxs.com",
+        "adsrvr.org",
+        "amazon-adsystem.com",
+        "criteo.com",
+        "criteo.net",
+        "taboola.com",
+        "outbrain.com",
+        "pubmatic.com",
+        "rubiconproject.com",
+        "openx.net",
+        "casalemedia.com",
+        "smartadserver.com",
+        "3lift.com",
+        "media.net",
+        "sharethrough.com",
+        "teads.tv",
+        "yieldmo.com",
+        "indexww.com",
+        "bidswitch.net",
+        "adform.net",
+        "moatads.com",
+        "adcolony.com",
+        "applovin.com",
+        "mgid.com",
+        "revcontent.com",
+        "zedo.com",
+        "undertone.com",
+        "gumgum.com",
+        "sovrn.com",
+        "lijit.com"
+      ],
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "sub_frame",
+        "script",
+        "image",
+        "stylesheet",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "media",
+        "websocket",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "google-analytics.com",
+        "scorecardresearch.com",
+        "quantserve.com",
+        "hotjar.com",
+        "mixpanel.com",
+        "fullstory.com",
+        "mouseflow.com",
+        "crazyegg.com",
+        "chartbeat.com",
+        "bluekai.com",
+        "demdex.net",
+        "krxd.net",
+        "exelator.com",
+        "agkn.com",
+        "rlcdn.com",
+        "tapad.com",
+        "crwdcntrl.net",
+        "everesttech.net",
+        "eyeota.net",
+        "bounceexchange.com",
+        "clarity.ms",
+        "adsymptotic.com",
+        "id5-sync.com",
+        "liadm.com"
+      ],
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "sub_frame",
+        "script",
+        "image",
+        "stylesheet",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "media",
+        "websocket",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "popads.net",
+        "popcash.net",
+        "propellerads.com",
+        "adsterra.com",
+        "onclickads.net",
+        "onclkds.com",
+        "clickadu.com",
+        "hilltopads.net",
+        "exoclick.com",
+        "exosrv.com",
+        "juicyads.com",
+        "trafficjunky.net",
+        "adcash.com",
+        "popmyads.com",
+        "coinhive.com",
+        "coin-hive.com"
+      ],
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "sub_frame",
+        "script",
+        "image",
+        "stylesheet",
+        "font",
+        "object",
+        "xmlhttprequest",
+        "ping",
+        "media",
+        "websocket",
+        "other"
+      ]
+    }
+  }
+]

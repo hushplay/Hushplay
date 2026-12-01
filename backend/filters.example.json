@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "adKeys": ["adPlacements", "playerAds", "adSlots"],
+  "adRenderers": ["adSlotRenderer"],
+  "hide": ["ytd-ad-slot-renderer"],
+  "skipButtons": [".ytp-skip-ad-button"],
+  "enforcement": ["ytd-enforcement-message-view-model"]
+}

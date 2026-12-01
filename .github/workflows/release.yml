@@ -1,0 +1,14 @@
+# Push a tag such as v1.1.0: builds the packages and publishes them with checksums.
+name: release
+on: { push: { tags: ['v*'] } }
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - run: ruby tools/check.rb && ./tools/build.sh && cd dist && sha256sum *.zip > SHA256SUMS.txt
+      - run: gh release create "$TAG" dist/* --generate-notes --verify-tag
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ github.ref_name }}' }

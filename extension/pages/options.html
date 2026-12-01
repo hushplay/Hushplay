@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hushplay</title>
+<link rel="stylesheet" href="../lib/theme.css"><link rel="stylesheet" href="options.css"></head>
+<body><main>
+<header><img src="../icons/48.png" alt="" width="36" height="36"><h1 data-t="settingsTitle"></h1></header>
+<p class="error" id="error" role="alert"></p>
+
+<section><h2 data-t="account"></h2>
+  <div id="signedOut" hidden><p class="muted" id="why"></p><div id="loginForm"></div></div>
+  <div id="signedIn" class="stack" hidden><p id="who"></p><p class="muted" id="sync"></p>
+    <div class="actions"><button class="btn" id="signOut" data-t="signOut"></button><button class="btn danger" id="del" data-t="delAccount"></button></div>
+    <div class="note" id="delAsk" hidden><p data-t="delAsk"></p><div class="actions"><button class="btn danger" id="delYes" data-t="delAccount"></button><button class="btn" id="delNo" data-t="keepAccount"></button></div></div>
+  </div></section>
+
+<fieldset id="controls">
+<section><h2 data-t="blocking"></h2><div class="rows">
+  <label class="row"><span><span data-t="enabled"></span><small data-t="enabledD"></small></span><input type="checkbox" data-set="enabled"></label>
+  <label class="row"><span><span data-t="trackers"></span><small data-t="trackersD"></small></span><input type="checkbox" data-set="trackers"></label>
+  <label class="row"><span><span data-t="acceptableAds"></span><small data-t="acceptableAdsD"></small></span><input type="checkbox" data-set="acceptableAds"></label>
+  <label class="row"><span><span data-t="sponsorSkip"></span><small data-t="sponsorSkipD"></small></span><input type="checkbox" data-set="sponsorSkip"></label>
+</div></section>
+
+<section><h2 data-t="focus"></h2><div class="rows">
+  <label class="row"><span><span data-t="focusMode"></span><small data-t="focusModeD"></small></span><input type="checkbox" data-set="focusMode"></label>
+  <label class="row"><span><span data-t="dailyLimit"></span><small data-t="dailyLimitD"></small></span><select id="dailyLimit"></select></label>
+  <label class="row"><span><span data-t="hideShorts"></span></span><input type="checkbox" data-set="hideShorts"></label>
+  <label class="row"><span><span data-t="hideRelated"></span></span><input type="checkbox" data-set="hideRelated"></label>
+  <label class="row"><span><span data-t="hideComments"></span></span><input type="checkbox" data-set="hideComments"></label>
+  <label class="row"><span><span data-t="hideThumbs"></span></span><input type="checkbox" data-set="hideThumbs"></label>
+  <label class="row"><span><span data-t="hideEndCards"></span></span><input type="checkbox" data-set="hideEndCards"></label>
+  <label class="row"><span><span data-t="hideLiveChat"></span></span><input type="checkbox" data-set="hideLiveChat"></label>
+</div></section>
+
+<section><h2>YouTube</h2><div class="rows">
+  <label class="row"><span><span data-t="backgroundPlay"></span><small data-t="backgroundPlayD"></small></span><input type="checkbox" data-set="backgroundPlay"></label>
+  <label class="row"><span><span data-t="dataSaver"></span><small data-t="dataSaverD"></small></span><input type="checkbox" data-set="dataSaver"></label>
+</div></section>
+
+<section><h2 data-t="privacy"></h2><div class="rows">
+  <label class="row"><span><span data-t="cleanLinks"></span><small data-t="cleanLinksD"></small></span><input type="checkbox" data-set="cleanLinks"></label>
+  <div class="stack data"><p class="muted" data-t="localData"></p>
+    <div class="actions"><button class="btn" id="export" data-t="export"></button><button class="btn" id="import" data-t="import"></button><button class="btn danger" id="erase" data-t="erase"></button></div>
+    <input type="file" id="file" accept="application/json,.json" hidden>
+    <div class="note" id="eraseAsk" hidden><p data-t="eraseAsk"></p><div class="actions"><button class="btn danger" id="eraseYes" data-t="erase"></button><button class="btn" id="eraseNo" data-t="cancel"></button></div></div>
+    <p class="muted" id="dataMsg" role="status"></p></div>
+</div></section>
+
+<section><h2 data-t="allowedH"></h2><div class="rows" id="allowed"></div></section>
+<section><h2 data-t="zapsH"></h2><div class="rows" id="zaps"></div></section>
+<section><h2 data-t="filtersH"></h2><div class="stack"><p class="muted" id="filters"></p><div class="actions"><button class="btn" id="update" data-t="check"></button></div></div></section>
+</fieldset>
+<section><label class="row"><span data-t="language"></span><select id="lang"></select></label></section>
+<p class="muted" data-t="disclaimer"></p>
+</main><script type="module" src="options.js"></script></body></html>

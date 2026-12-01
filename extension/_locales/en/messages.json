@@ -1,0 +1,398 @@
+{
+  "extName": {
+    "message": "Hushplay – ad blocker for video"
+  },
+  "extDesc": {
+    "message": "Blocks video, banner and feed ads on YouTube, stops trackers, and hides distractions. Not affiliated with YouTube or Google."
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "settingsTitle": {
+    "message": "Hushplay settings"
+  },
+  "signInStart": {
+    "message": "Sign in to start blocking"
+  },
+  "on": {
+    "message": "Blocking is on"
+  },
+  "off": {
+    "message": "Blocking is off"
+  },
+  "adsRemoved": {
+    "message": "Ads removed so far: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "today": {
+    "message": "Watched today: $A$ min",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "sponsorsSkipped": {
+    "message": "Sponsor parts skipped: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "allowChannel": {
+    "message": "Allow ads from this channel"
+  },
+  "allowSite": {
+    "message": "Allow ads on this site"
+  },
+  "zapBtn": {
+    "message": "Hide something on this page"
+  },
+  "zapFail": {
+    "message": "This page doesn't allow hiding elements."
+  },
+  "blockedNote": {
+    "message": "YouTube is refusing to play even when ads are skipped. Check for filter updates, or turn blocking off for this video."
+  },
+  "fallbackNote": {
+    "message": "YouTube refused a video, so ads now load muted and get skipped. Full blocking returns within 24 hours."
+  },
+  "check": {
+    "message": "Check for updates"
+  },
+  "checking": {
+    "message": "Checking…"
+  },
+  "tryFull": {
+    "message": "Try full blocking now"
+  },
+  "account": {
+    "message": "Account"
+  },
+  "noAccount": {
+    "message": "You’re using Hushplay without an account. Settings stay on this device."
+  },
+  "noLogin": {
+    "message": "Email sign-in isn’t available yet. Everything works without an account."
+  },
+  "signedInAs": {
+    "message": "Signed in as $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "syncOk": {
+    "message": "Your settings sync to every browser you sign in to. Allowed sites and hidden elements stay on this device."
+  },
+  "syncBad": {
+    "message": "Settings didn’t sync: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "signOut": {
+    "message": "Sign out"
+  },
+  "delAccount": {
+    "message": "Delete account"
+  },
+  "delAsk": {
+    "message": "This deletes your account and synced settings. It can’t be undone."
+  },
+  "keepAccount": {
+    "message": "Keep account"
+  },
+  "blocking": {
+    "message": "Blocking"
+  },
+  "enabled": {
+    "message": "Block ads"
+  },
+  "enabledD": {
+    "message": "Video, overlay, banner and feed ads on YouTube and embedded players"
+  },
+  "trackers": {
+    "message": "Block trackers and malicious domains"
+  },
+  "trackersD": {
+    "message": "Works on every site"
+  },
+  "acceptableAds": {
+    "message": "Allow non-intrusive ads"
+  },
+  "acceptableAdsD": {
+    "message": "Shows banners and feed ads. Video and pop-up ads stay blocked"
+  },
+  "sponsorSkip": {
+    "message": "Skip sponsor parts inside videos"
+  },
+  "sponsorSkipD": {
+    "message": "Uses the free SponsorBlock community data. Sends only 4 characters of a scrambled video ID, so it can’t tell which video you watch"
+  },
+  "focus": {
+    "message": "Focus"
+  },
+  "focusMode": {
+    "message": "Focus mode"
+  },
+  "focusModeD": {
+    "message": "One switch: hides the home feed, Shorts, related videos, comments and end cards"
+  },
+  "dailyLimit": {
+    "message": "Daily watch limit"
+  },
+  "dailyLimitD": {
+    "message": "Pauses the video when your time is up. Counted only on this device"
+  },
+  "noLimit": {
+    "message": "No limit"
+  },
+  "mins": {
+    "message": "$A$ min",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "limitHit": {
+    "message": "You reached today’s limit of $A$ minutes.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "more15": {
+    "message": "15 more minutes"
+  },
+  "stopNow": {
+    "message": "Stop for today"
+  },
+  "skippedToast": {
+    "message": "Sponsor part skipped"
+  },
+  "undo": {
+    "message": "Go back"
+  },
+  "backgroundPlay": {
+    "message": "Background play"
+  },
+  "backgroundPlayD": {
+    "message": "Keeps playing when you switch to another tab"
+  },
+  "dataSaver": {
+    "message": "Data saver"
+  },
+  "dataSaverD": {
+    "message": "Plays videos at 360p or lower"
+  },
+  "hideShorts": {
+    "message": "Hide Shorts"
+  },
+  "hideRelated": {
+    "message": "Hide related videos"
+  },
+  "hideComments": {
+    "message": "Hide comments"
+  },
+  "hideThumbs": {
+    "message": "Hide thumbnails"
+  },
+  "hideEndCards": {
+    "message": "Hide end cards"
+  },
+  "hideLiveChat": {
+    "message": "Hide live chat"
+  },
+  "privacy": {
+    "message": "Privacy and data"
+  },
+  "cleanLinks": {
+    "message": "Remove tracking from YouTube links"
+  },
+  "cleanLinksD": {
+    "message": "Drops codes such as si, pp and utm that show who shared a link"
+  },
+  "localData": {
+    "message": "Hushplay has no analytics and doesn’t record what you watch. Your data stays on this device unless you sign in."
+  },
+  "export": {
+    "message": "Save a backup"
+  },
+  "import": {
+    "message": "Restore a backup"
+  },
+  "erase": {
+    "message": "Erase my data"
+  },
+  "eraseAsk": {
+    "message": "This resets settings, lists, counts and watch time on this device. It can’t be undone."
+  },
+  "cancel": {
+    "message": "Keep my data"
+  },
+  "badBackup": {
+    "message": "That file isn’t a Hushplay backup."
+  },
+  "restored": {
+    "message": "Backup restored."
+  },
+  "erased": {
+    "message": "Data erased."
+  },
+  "allowedH": {
+    "message": "Channels and sites with ads allowed"
+  },
+  "allowedE": {
+    "message": "None yet. Open Hushplay on a video or site to allow its ads."
+  },
+  "channel": {
+    "message": "Channel"
+  },
+  "siteW": {
+    "message": "Site"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "zapsH": {
+    "message": "Hidden page elements"
+  },
+  "zapsE": {
+    "message": "None yet. Open Hushplay on a page and choose “Hide something on this page”."
+  },
+  "showAgain": {
+    "message": "Show again"
+  },
+  "filtersH": {
+    "message": "Filters"
+  },
+  "updated": {
+    "message": "Updated $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "notUpdated": {
+    "message": "Not updated yet"
+  },
+  "domains": {
+    "message": ", $A$ ad, tracker and malware domains",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "daily": {
+    "message": ". Checked every day."
+  },
+  "lastFail": {
+    "message": "Last check failed: $A$.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "language": {
+    "message": "Language"
+  },
+  "langAuto": {
+    "message": "Same as browser"
+  },
+  "disclaimer": {
+    "message": "Not affiliated with YouTube or Google. Blocking ads may go against YouTube’s terms."
+  },
+  "email": {
+    "message": "Email"
+  },
+  "sendCode": {
+    "message": "Email me a code"
+  },
+  "badEmail": {
+    "message": "Enter an email address, like name@example.com."
+  },
+  "guestBtn": {
+    "message": "Continue without an account"
+  },
+  "code": {
+    "message": "Code"
+  },
+  "signIn": {
+    "message": "Sign in"
+  },
+  "otherEmail": {
+    "message": "Use another email"
+  },
+  "again": {
+    "message": "Send another code"
+  },
+  "sentTo": {
+    "message": "We sent a code to $A$.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "sentAgain": {
+    "message": "We sent another code to $A$.",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "badCode": {
+    "message": "Enter the code from the email. It has only numbers."
+  },
+  "errNet": {
+    "message": "Can't reach the sign-in server. Check your connection and try again."
+  },
+  "errMany": {
+    "message": "Too many tries. Wait a minute, then try again."
+  },
+  "errCode": {
+    "message": "That code is wrong or has expired. Check the newest email, or send another code."
+  },
+  "errServer": {
+    "message": "The sign-in server has a problem. Try again in a few minutes."
+  },
+  "errAny": {
+    "message": "Something went wrong. Try again."
+  },
+  "errSignIn": {
+    "message": "Sign in first."
+  },
+  "zTap": {
+    "message": "Tap or click what you want to hide."
+  },
+  "zAsk": {
+    "message": "Hide the highlighted part?"
+  },
+  "zHide": {
+    "message": "Hide"
+  },
+  "zMore": {
+    "message": "Select more"
+  },
+  "zLess": {
+    "message": "Select less"
+  },
+  "zClose": {
+    "message": "Close"
+  }
+}

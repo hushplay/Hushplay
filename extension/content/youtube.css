@@ -1,0 +1,22 @@
+/* Ad containers. The first block is removed unless non-intrusive ads are allowed. */
+html:not([data-hp-off]):not([data-hp-okads]) :is(
+  ytd-ad-slot-renderer, ytm-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-banner-promo-renderer,
+  ytd-statement-banner-renderer, ytd-promoted-sparkles-web-renderer, ytd-promoted-sparkles-text-search-renderer,
+  ytd-promoted-video-renderer, ytd-compact-promoted-video-renderer, ytd-display-ad-renderer, ytd-search-pyv-renderer,
+  ytd-companion-slot-renderer, ytd-action-companion-ad-renderer, ytd-player-legacy-desktop-watch-ads-renderer,
+  ytd-primetime-promo-renderer, ytd-brand-video-shelf-renderer, ytm-promoted-sparkles-web-renderer,
+  ytm-promoted-sparkles-text-search-renderer, ytm-promoted-video-renderer, ytm-companion-slot, ytmusic-mealbar-promo-renderer,
+  ytmusic-statement-banner-renderer, #masthead-ad, #player-ads, #offer-module),
+html:not([data-hp-off]):not([data-hp-okads]) ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer),
+html:not([data-hp-off]):not([data-hp-okads]) ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+/* Overlay and pop-up ads are never "non-intrusive". */
+html:not([data-hp-off]) :is(.ytp-ad-overlay-container, .ytp-ad-image-overlay, .ytp-suggested-action, ytd-mealbar-promo-renderer, ytm-mealbar-promo-renderer, .ytp-paid-content-overlay-ad) { display: none !important; }
+
+/* Distraction switches */
+html[data-hp-hide~="shorts"] :is(ytd-reel-shelf-renderer, ytm-reel-shelf-renderer, ytd-rich-shelf-renderer[is-shorts], grid-shelf-view-model:has(ytm-shorts-lockup-view-model), ytm-shorts-lockup-view-model, ytd-guide-entry-renderer:has(a[title="Shorts"]), ytd-mini-guide-entry-renderer:has(a[title="Shorts"]), ytm-pivot-bar-item-renderer:has(.pivot-shorts), yt-tab-shape[tab-title="Shorts"], ytd-video-renderer:has(a[href^="/shorts/"]), ytd-rich-item-renderer:has(a[href^="/shorts/"]), ytm-video-with-context-renderer:has(a[href^="/shorts/"])),
+html[data-hp-hide~="home"] :is(ytd-browse[page-subtype="home"] #contents, ytm-browse:has(ytm-rich-grid-renderer) ytm-rich-grid-renderer),
+html[data-hp-hide~="comments"] :is(ytd-comments, ytm-comments-entry-point-header-renderer, ytm-comment-section-renderer, ytd-watch-flexy #comments),
+html[data-hp-hide~="related"] :is(ytd-watch-flexy #related, ytm-single-column-watch-next-results-renderer ytm-item-section-renderer[section-identifier="related-items"]),
+html[data-hp-hide~="endcards"] :is(.ytp-ce-element, .ytp-endscreen-content, .ytp-fullscreen-grid),
+html[data-hp-hide~="livechat"] :is(ytd-live-chat-frame, #chat-container) { display: none !important; }
+html[data-hp-hide~="thumbs"] :is(ytd-thumbnail img, yt-thumbnail-view-model img, .media-item-thumbnail-container img, ytm-thumbnail-cover img) { visibility: hidden !important; }

@@ -1,0 +1,8 @@
+.DS_Store
+private/
+dist/
+extension/_metadata/
+*.pem
+*.crx
+.env*
+.claude/

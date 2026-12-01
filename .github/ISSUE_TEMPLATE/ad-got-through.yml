@@ -1,0 +1,9 @@
+name: An ad or warning got through
+description: Help us keep up with YouTube
+labels: [filters]
+body:
+  - { type: input, id: link, attributes: { label: Video link }, validations: { required: true } }
+  - { type: input, id: browser, attributes: { label: Browser and device, placeholder: "Chrome 158, Windows 11" }, validations: { required: true } }
+  - { type: input, id: version, attributes: { label: Hushplay version } }
+  - { type: textarea, id: what, attributes: { label: What you saw, description: Hide your name and photo in screenshots. }, validations: { required: true } }
+  - { type: checkboxes, id: other, attributes: { label: Check first, options: [ { label: "No other ad blocker is running on YouTube", required: true } ] } }

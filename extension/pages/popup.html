@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hushplay</title>
+<link rel="stylesheet" href="../lib/theme.css"><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><img src="../icons/48.png" alt="" width="24" height="24"><strong>Hushplay</strong><button class="btn link" id="settings" data-t="settings"></button></header>
+<main id="login" hidden><h1 data-t="signInStart"></h1><div id="loginForm"></div></main>
+<main id="app" hidden>
+  <label class="row power"><span><strong id="status"></strong><small id="count"></small><small id="watched"></small></span><input type="checkbox" data-set="enabled"></label>
+  <div class="note" id="note" hidden><p id="noteText"></p><button class="btn" id="noteBtn"></button></div>
+  <div class="rows" id="here">
+    <label class="row" id="channelRow" hidden><span><span data-t="allowChannel"></span><small id="channelName"></small></span><input type="checkbox" id="channel"></label>
+    <label class="row" id="siteRow" hidden><span><span data-t="allowSite"></span><small id="siteName"></small></span><input type="checkbox" id="site"></label>
+    <label class="row"><span><span data-t="focusMode"></span></span><input type="checkbox" data-set="focusMode"></label>
+    <label class="row"><span><span data-t="sponsorSkip"></span></span><input type="checkbox" data-set="sponsorSkip"></label>
+    <label class="row"><span><span data-t="hideShorts"></span></span><input type="checkbox" data-set="hideShorts"></label>
+    <label class="row"><span><span data-t="backgroundPlay"></span></span><input type="checkbox" data-set="backgroundPlay"></label>
+  </div>
+  <p class="error" id="error" role="alert"></p>
+  <button class="btn wide" id="zap" data-t="zapBtn" hidden></button>
+</main>
+<script type="module" src="popup.js"></script></body></html>
