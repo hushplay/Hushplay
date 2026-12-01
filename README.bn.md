@@ -2,7 +2,7 @@
 
 YouTube-এর জন্য ফ্রি ও ওপেন সোর্স বিজ্ঞাপন ব্লকার। আপনার সময় ও গোপনীয়তাও রক্ষা করে। **[Read in English](README.md)**
 
-### [⬇ Chrome-এর জন্য ডাউনলোড করুন](https://github.com/absmunna44-cell/Hushplay/releases/latest/download/hushplay-chrome.zip)
+### [⬇ Chrome-এর জন্য ডাউনলোড করুন](https://github.com/hushplay/Hushplay/releases/latest/download/hushplay-chrome.zip)
 
 ফ্রি, প্রায় ৫০ KB, অ্যাকাউন্ট লাগে না।
 
@@ -21,12 +21,36 @@ YouTube-এর জন্য ফ্রি ও ওপেন সোর্স বি
 
 ## ইনস্টল
 
-1. **[zip ডাউনলোড করুন](https://github.com/absmunna44-cell/Hushplay/releases/latest/download/hushplay-chrome.zip)**, আনজিপ করে Documents-এর মতো স্থায়ী জায়গায় রাখুন।
+1. **[zip ডাউনলোড করুন](https://github.com/hushplay/Hushplay/releases/latest/download/hushplay-chrome.zip)**, আনজিপ করে Documents-এর মতো স্থায়ী জায়গায় রাখুন।
 2. `chrome://extensions` খুলে **Developer mode** চালু করুন।
 3. **Load unpacked** চাপুন, আনজিপ করা ফোল্ডারটি বেছে নিন।
 4. YouTube-এ অন্য অ্যাড ব্লকার বন্ধ করে ট্যাব রিলোড করুন।
 
 ফোল্ডারটি মুছবেন না, Chrome সেখান থেকেই এক্সটেনশন চালায়।
+
+### আনজিপ করা
+
+**Windows:** zip-এ ডান ক্লিক করে **Extract All** চাপুন, Documents বাছুন। **Mac:** zip-এ ডাবল ক্লিক করে ফোল্ডারটি Documents-এ রাখুন। যে ফোল্ডারের ভেতরে সরাসরি `manifest.json` আছে, সেটিই বাছবেন।
+
+### অন্য ব্রাউজার
+
+একই নিয়ম। Edge-এ `edge://extensions`, Brave-এ `brave://extensions`, Opera-তে `opera://extensions` খুলুন।
+
+### আপডেট
+
+নতুন zip নামিয়ে ফোল্ডারের ফাইল বদলে দিন, তারপর `chrome://extensions`-এ Hushplay-এর রিলোড আইকন চাপুন। সেটিংস থেকে যাবে।
+
+### মুছে ফেলা
+
+`chrome://extensions`-এ Hushplay-এর **Remove** চাপুন, তারপর ফোল্ডারটি মুছুন।
+
+### কাজ করছে না?
+
+**Manifest file is missing:** ভুল ফোল্ডার বাছা হয়েছে। যেটির ভেতরে `manifest.json` আছে সেটি বাছুন।
+
+**বিজ্ঞাপন আসছে:** YouTube ট্যাব রিলোড করুন, **Block ads** চালু কি না দেখুন, অন্য অ্যাড ব্লকার বন্ধ করুন।
+
+**আইকন দেখা যাচ্ছে না:** টুলবারের পাজল আইকন চেপে Hushplay পিন করুন।
 
 ## নিরাপদ কি?
 
