@@ -2,6 +2,10 @@
 
 YouTube-এর জন্য ফ্রি ও ওপেন সোর্স বিজ্ঞাপন ব্লকার। আপনার সময় ও গোপনীয়তাও রক্ষা করে। **[Read in English](README.md)**
 
+### [⬇ Chrome-এর জন্য ডাউনলোড করুন](https://github.com/absmunna44-cell/Hushplay/releases/latest/download/hushplay-chrome.zip)
+
+ফ্রি, প্রায় ৫০ KB, অ্যাকাউন্ট লাগে না।
+
 ## কী কী করে
 
 - **বিজ্ঞাপন ব্লক**: ভিডিও, ওভারলে, ব্যানার, ফিড, শর্টস ও এমবেড প্লেয়ারের বিজ্ঞাপন
@@ -17,12 +21,19 @@ YouTube-এর জন্য ফ্রি ও ওপেন সোর্স বি
 
 ## ইনস্টল
 
-1. **Releases** থেকে `hushplay-chrome.zip` নামিয়ে আনজিপ করুন।
+1. **[zip ডাউনলোড করুন](https://github.com/absmunna44-cell/Hushplay/releases/latest/download/hushplay-chrome.zip)**, আনজিপ করে Documents-এর মতো স্থায়ী জায়গায় রাখুন।
 2. `chrome://extensions` খুলে **Developer mode** চালু করুন।
 3. **Load unpacked** চাপুন, আনজিপ করা ফোল্ডারটি বেছে নিন।
 4. YouTube-এ অন্য অ্যাড ব্লকার বন্ধ করে ট্যাব রিলোড করুন।
 
 ফোল্ডারটি মুছবেন না, Chrome সেখান থেকেই এক্সটেনশন চালায়।
+
+## নিরাপদ কি?
+
+- পুরো কোড খোলা, লুকানো কিছু নেই, বাইরের কোনো প্যাকেজ নেই।
+- zip ফাইল GitHub নিজে এই কোড থেকে বানায়, প্রতিবার নিরাপত্তা পরীক্ষা চলে।
+- কোনো তথ্য সংগ্রহ করে না: [Privacy](PRIVACY.md), [Security](SECURITY.md)।
+- শুধু এই পেজ থেকেই ডাউনলোড করুন। ফাইল মেলাতে release-এর `SHA256SUMS.txt` দেখুন।
 
 **মোবাইল:** Android ও iPhone-এর Chrome-এ এক্সটেনশন চলে না। Chrome এক্সটেনশন সমর্থন করে এমন Android ব্রাউজার ব্যবহার করুন।
 

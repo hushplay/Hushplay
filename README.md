@@ -2,6 +2,10 @@
 
 Free, open-source ad blocker for YouTube that also protects your time and privacy. English and বাংলা. **[বাংলায় পড়ুন](README.bn.md)**
 
+### [⬇ Download for Chrome](https://github.com/absmunna44-cell/Hushplay/releases/latest/download/hushplay-chrome.zip)
+
+Free, about 50 KB, no account. Works in Chrome, Edge, Brave and Opera on a computer. Chrome is the one we test.
+
 <img src="docs/popup.png" width="300" alt="Hushplay popup with blocking on">
 
 ## What it does
@@ -19,14 +23,14 @@ Free, open-source ad blocker for YouTube that also protects your time and privac
 
 No account, no analytics, no dependencies.
 
-## Install
+## Install (about a minute)
 
-1. Download `hushplay-chrome.zip` from **Releases** and unzip it.
-2. Open `chrome://extensions`, turn on **Developer mode**.
+1. **[Download the zip](https://github.com/absmunna44-cell/Hushplay/releases/latest/download/hushplay-chrome.zip)** and unzip it. Put the folder somewhere permanent, such as Documents.
+2. Open `chrome://extensions` and turn on **Developer mode** (top right).
 3. Click **Load unpacked** and choose the unzipped folder.
 4. Turn off other ad blockers on YouTube and reload your tabs.
 
-Keep the folder: Chrome runs the extension from it. To update, replace its files and click reload.
+Developer mode is needed because Hushplay isn't in the Chrome Web Store. Keep the folder: Chrome runs the extension from it. To update, replace its files and click reload.
 
 **Phones:** Chrome on Android and iPhone doesn't support extensions. Use an Android browser that accepts Chrome extensions. A Firefox package is in Releases but isn't tested yet. The YouTube app can't be changed.
 
